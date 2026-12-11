@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24T05:27:53Z",
+  "updated": "2026-12-11T01:52:24Z",
   "source": "https://www.thekauaibus.com/announcements",
   "alerts": [
     {
@@ -62,6 +62,16 @@
           "textColor": "#FFFFFF"
         }
       ],
+      "stops": []
+    },
+    {
+      "id": 77659,
+      "title": "Route Cancellation",
+      "text": "Due to staffing limitations the following routes will be canceled today December 10th 2026, \n12:25pm Route 200 and 2:15pm Route 100. We apologize for the inconvenience and thank you for your patience.",
+      "start": "2026-12-10T10:00:00+00:00",
+      "end": "2026-12-12T09:59:59+00:00",
+      "global": true,
+      "routes": [],
       "stops": []
     }
   ]
