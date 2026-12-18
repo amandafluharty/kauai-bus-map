@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-15T01:00:14Z",
+  "updated": "2026-12-18T02:37:58Z",
   "source": "https://www.thekauaibus.com/announcements",
   "alerts": [
+    {
+      "id": 77863,
+      "title": "Route adjustments for Waimea Light Parade 2026",
+      "text": "Due to road closures on December 19th 2026\n\nRoute 200 departing from Līhu‘e at 3:25 pm, 4:25 pm, 5:25 pm, 6:25 pm, and 7:25 pm. will end at Makaweli Post Office.\n\nRoute 100 will start at Makaweli Post Office at 4:36 pm, 5:36 pm, 6:36 pm, 7:36 pm, 8:36 pm, and 9:36 pm, due to the road closures.\n\nThe last Route 100 bus will leave Kekaha at 4:15 pm.",
+      "start": "2026-12-14T10:00:00+00:00",
+      "end": "2026-12-21T09:59:59+00:00",
+      "global": true,
+      "routes": [],
+      "stops": []
+    },
     {
       "id": 72759,
       "title": "CLOSURE: KCC Performing Arts Center Bus Stop",
@@ -62,16 +72,6 @@
           "textColor": "#FFFFFF"
         }
       ],
-      "stops": []
-    },
-    {
-      "id": 77863,
-      "title": "Route adjustments for Waimea Light Parade 2026",
-      "text": "Due to road closures on December 19th 2026\n\nRoute 200 departing from Līhu‘e at 3:25 pm, 4:25 pm, 5:25 pm, 6:25 pm, and 7:25 pm. will end at Makaweli Post Office.\n\nRoute 100 will start at Makaweli Post Office at 4:36 pm, 5:36 pm, 6:36 pm, 7:36 pm, 8:36 pm, and 9:36 pm, due to the road closures.\n\nThe last Route 100 bus will leave Kekaha at 4:15 pm.",
-      "start": "2026-12-14T10:00:00+00:00",
-      "end": "2026-12-21T09:59:59+00:00",
-      "global": true,
-      "routes": [],
       "stops": []
     }
   ]
