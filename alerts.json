@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:46:09Z",
+  "updated": "2026-12-28T20:40:09Z",
   "source": "https://www.thekauaibus.com/announcements",
   "alerts": [
     {
@@ -62,26 +62,6 @@
           "textColor": "#FFFFFF"
         }
       ],
-      "stops": []
-    },
-    {
-      "id": 78499,
-      "title": "ROUTES CANCELED",
-      "text": "Due to staffing limitations the following routes will be canceled Saturday December 26th.\n6:25am Route 500, 8:15am Route 400, 10:25am Route 500 and the 12:15pm Route 400. we apologize for the inconvenience and thank you for your patience.",
-      "start": "2026-12-25T10:00:00+00:00",
-      "end": "2026-12-28T09:59:59+00:00",
-      "global": true,
-      "routes": [],
-      "stops": []
-    },
-    {
-      "id": 78502,
-      "title": "ROUTES CANCELED",
-      "text": "Additional ROUTES canceled SATURDAY, December 26th 2026\n6:25am ROUTE 200, 8:15am ROUTE 100, 10:25am ROUTE 200, 12:15pm ROUTE 100, 7:30am ROUTE 800, 10:15am ROUTE 30. We apologize for the inconvenience and thank you for your patience.",
-      "start": "2026-12-26T10:00:00+00:00",
-      "end": "2026-12-28T09:59:59+00:00",
-      "global": true,
-      "routes": [],
       "stops": []
     }
   ]
